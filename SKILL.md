@@ -1,6 +1,7 @@
 ---
 name: codex-collaborator
 description: Use when the user asks Claude to delegate coding work to Codex CLI, or mentions a design-implement-review workflow, codex collaboration, automated task execution, or splitting work between Claude (architecture/review) and Codex (coding/testing). Also use when the user says "design and implement," "full cycle," "create tasks for Codex," "let Codex implement this," or asks Claude to create task files for another agent to execute.
+user-invocable: true
 ---
 
 ## Overview
